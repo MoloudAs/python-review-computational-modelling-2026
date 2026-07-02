@@ -1,8 +1,4 @@
----
-title: "Readme"
-output: html_document
-date: "2026-07-02"
----
+
 # Python Review: Loops, Decisions, and List Comprehensions
 
 This repository contains teaching materials prepared for a hands-on Python review session in the course **Computational Modelling** at **Heinrich Heine University Düsseldorf**.
