@@ -46,10 +46,10 @@ Students work independently on exercises based on the examples and slides.
 
 Optional topics are included for extra practice if there is enough time.
 
-## Authors
+## Author
 
 Moloud Asakereh  
-Dalia Carvalho Rodrigues
+
 
 ## Course Context
 
